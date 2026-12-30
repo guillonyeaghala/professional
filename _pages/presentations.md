@@ -15,18 +15,18 @@ Pathophysiology of Human Disease (PUBH 6355), Fall 2016
 
 I am passionate about helping students improve their analytical skills and master the tools of data analysis through hands-on experiences, and develop science communication skills to relay their findings effectively to key stakeholders in clinical and translational research settings.
 
-<embed src="{{'/files/2026_UTMB_Somalogic_CKD_Journal_Club.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2026_UTMB_Somalogic_CKD_Journal_Club.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2025_WTC_MTX_BGUS_pathways_and_MPA_PK_parameters.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2025_WTC_MTX_BGUS_pathways_and_MPA_PK_parameters.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2021_HHRI_Microbiome_in_Transplantation.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2021_HHRI_Microbiome_in_Transplantation.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2021_ATC_CYP3A5_Phenotype_and_TAC_Management_Presentation.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2021_ATC_CYP3A5_Phenotype_and_TAC_Management_Presentation.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2019_SER_OLINK_and_SHCS.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2019_SER_OLINK_and_SHCS.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2016_Human_Pathophysiology_Carcinogens_Lecture.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2016_Human_Pathophysiology_Carcinogens_Lecture.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2015_Masters_Project_Ecologic_study_of_pesticides_US_TCGT_incidence.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2015_Masters_Project_Ecologic_study_of_pesticides_US_TCGT_incidence.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
 <embed src="{{'/files/2014_NARHC_Presumptive_Anti_Helminthic_Treatment_and_Prevalence_of_Parasitic_Infections_in_Newly_Arrived_Refugees_Minnesota_2010-2013.pdf'| relative_url }}" type="application/pdf" />
