@@ -4,6 +4,9 @@ title: "Toolkit"
 permalink: /toolkit/
 
 ---
+<style>
+.fluid-width-video-wrapper { margin-bottom: 120px; }
+</style>
 
 Toolkit_Bioinformatics_Notes_101_Basics
 <embed src="{{'/files/Toolkit_Bioinformatics_Notes_101_Basics.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:1000px;" />
