@@ -17,7 +17,7 @@ I am passionate about helping students students improve their analytical skills 
 
 <embed src="{{'/files/2026_UTMB_Somalogic_CKD_Journal_Club.pdf'| relative_url }}" type="application/pdf" />
 
-<embed src="{{'/files/files/2025_WTC_MTX_BGUS_pathways_and_MPA_PK_parameters.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2025_WTC_MTX_BGUS_pathways_and_MPA_PK_parameters.pdf'| relative_url }}" type="application/pdf" />
 
 <embed src="{{'/files/2021_HHRI_Microbiome_in_Transplantation.pdf'| relative_url }}" type="application/pdf" />
 
