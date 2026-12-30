@@ -5,6 +5,10 @@ permalink: /conferences/
 
 ---
 
+<style>
+.fluid-width-video-wrapper { margin-bottom: 120px; }
+</style>
+
 <embed src="{{'/files/2026_ASN_Impact_of_Telemedicine_Utilization.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:1000px;" />
 
 <embed src="{{'/files/2026_ATC_Gut_Microbiome_Reactivation_of_MMF_Poster.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:1000px;" />
