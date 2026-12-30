@@ -4,6 +4,9 @@ title: "Presentations"
 permalink: /presentations/
 
 ---
+<style>
+.fluid-width-video-wrapper { margin-bottom: 120px; }
+</style>
 
 In addition to the various presentations listed below, I also served as a teaching assistant for courses in the epidemiology and community health department at the University of Minnesota, Twin cities campus:
 
