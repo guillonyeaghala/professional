@@ -29,4 +29,4 @@ I am passionate about helping students improve their analytical skills and maste
 
 <embed src="{{'/files/2015_Masters_Project_Ecologic_study_of_pesticides_US_TCGT_incidence.pdf'| relative_url }}" type="application/pdf" style="display:block; margin-bottom:40px;" />
 
-<embed src="{{'/files/2014_NARHC_Presumptive_Anti_Helminthic_Treatment_and_Prevalence_of_Parasitic_Infections_in_Newly_Arrived_Refugees_Minnesota_2010-2013.pdf'| relative_url }}" type="application/pdf" />
+<embed src="{{'/files/2014_NARHC_Presumptive_Anti_Helminthic_Treatment_and_Prevalence_of_Parasitic_Infections_in_Newly_Arrived_Refugees_Minnesota_2010-2013.pdf'| relative_url }}" type="application/pdf" https://github.com/guillonyeaghala/professional/tree/master/_pages />
