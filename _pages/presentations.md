@@ -13,7 +13,7 @@ Pathophysiology of Human Disease (PUBH 6355), Fall 2018
 Epidemiologic Methods II (PUBH 6342), Spring 2018
 Pathophysiology of Human Disease (PUBH 6355), Fall 2016
 
-I am passionate about helping students students improve their analytical skills and master the tools of data analysis through hands-on experiences, and develop science communication skils to relay their findings effectively to key stakeholders in clinical and translational research settings.
+I am passionate about helping students improve their analytical skills and master the tools of data analysis through hands-on experiences, and develop science communication skills to relay their findings effectively to key stakeholders in clinical and translational research settings.
 
 <embed src="{{'/files/2026_UTMB_Somalogic_CKD_Journal_Club.pdf'| relative_url }}" type="application/pdf" />
 
