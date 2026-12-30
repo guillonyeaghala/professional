@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Guillaume Onyeaghala"
 title_separator          : "-"
 name                     : &name "Guillaume Onyeaghala"
-description              : &description "Epidemiologist | Data Analyst & Bioinformatics Analyst | Chronic Disease Research & Microbiome Research"
+description              : &description "Epidemiologist | Data Scientist & Bioinformatics Analyst | Chronic Disease, Microbiome Ecology and Drug Metabolism Research"
 url                      : https://guillonyeaghala.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "guillonyeaghala/guillonyeaghala.github.io"
+baseurl                  : "/professional" # the subpath of your site, e.g. "/blog"
+repository               : "guillonyeaghala/professional"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
